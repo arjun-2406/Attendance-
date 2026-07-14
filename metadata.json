@@ -1,0 +1,6 @@
+{
+  "name": "Attendance Tracker",
+  "description": "Maintain and analyze daily 7-period student attendance from July to December with subject-wise tracking, automated low-attendance alerts, and exportable reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
